@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-t="l">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أكاديمية خواص الموائع | MOAZ OSMAN</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f7;--cd:#fff;--tx:#17323a;--hd:#0e6f7a;--mu:#5d7a85;--ac:#e8891d;--tl:#0e7a85;--g1:#0c606b;--g2:#1b9aa6;--bd:#cfdde6;--pl:#e6eef4;--ok:#1f9d55;--no:#d64545;--sh:0 8px 24px #0e6f7a1a;--c:#0e7a85;--fs:16px;--ff:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic",Tahoma,sans-serif}
+[data-t=d]{--bg:#0a171c;--cd:#10262d;--tx:#e6f1f4;--hd:#5fd0dc;--mu:#8fb0b8;--bd:#1f3d46;--pl:#16313a;--sh:0 8px 24px #0008}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
+body{font-family:var(--ff);font-size:var(--fs);line-height:1.85;background:var(--bg);color:var(--tx);transition:background .4s,color .4s;padding-bottom:24px}
+button,input{font:inherit;color:inherit}
+header{background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;padding:12px 14px 10px;position:relative;overflow:hidden}
+.h1r{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative}header h1{font-size:1.3em;line-height:1.5}
+header small{opacity:.85;position:relative;display:block;font-size:.78em;line-height:1.5}
+.xp{background:#ffffff30;border-radius:999px;padding:0 12px;font-size:.85em;white-space:nowrap}
+.hr{display:flex;gap:8px;margin:8px 0;position:relative;flex-wrap:wrap}
+.hb{all:unset;cursor:pointer;background:#eef3f7;color:#17323a;border:1px solid #cfdde6;border-radius:12px;padding:2px 14px;font-size:.85em;position:relative;overflow:hidden;transition:.2s}.hb:hover{transform:translateY(-2px)}.hb:active{transform:scale(.95)}
+.pb{height:10px;border-radius:9px;background:#ffffff44;overflow:hidden;position:relative}
+.pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e8891d,#ffb347,#e8891d);background-size:200%;animation:sh 2s linear infinite;transition:width .9s}
+#pt{margin-top:2px;position:relative;font-size:.85em}
+.bb{position:absolute;border-radius:50%;background:#ffffff1c;animation:fl 8s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-22px) translateX(10px) scale(1.15)}}@keyframes sh{to{background-position:-200%}}
+@keyframes pop{40%{transform:scale(1.06)}}@keyframes shk{20%,60%{transform:translateX(7px)}40%,80%{transform:translateX(-7px)}}
+@keyframes gl{50%{box-shadow:0 0 0 6px #e8891d22}}@keyframes sl{from{transform:translateY(60px);opacity:0}}@keyframes bn{50%{transform:translateY(-6px)}}
+#tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 10px;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--bd);scrollbar-width:none}
+.tb{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;flex:none;white-space:nowrap;background:var(--pl);border:1px solid var(--bd);border-radius:999px;padding:2px 14px;font-size:.9em;transition:.25s;position:relative;overflow:hidden;color:var(--tx)}
+.tb.on{background:var(--tl);color:#fff;border-color:var(--tl);box-shadow:0 5px 14px #0003}.tb:hover{transform:translateY(-2px)}.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+main{padding:10px 12px;max-width:780px;margin:auto}
+.rv{opacity:0;transform:translateY(22px) scale(.98);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:16px;margin:12px 0;box-shadow:var(--sh);scroll-margin-top:64px}
+.card.dn{border-color:var(--ok)}h3{color:var(--hd);font-size:1.15em;line-height:1.5}h2.t{color:var(--hd);font-size:1.25em;margin:10px 0 4px}
+.hero{background:linear-gradient(135deg,var(--g1),var(--g2) 62%,#e8891d);color:#fff;border-radius:22px;padding:18px 16px;position:relative;overflow:hidden}
+.hero h2{font-size:1.5em;line-height:1.5;position:relative}.hero p{position:relative;margin:4px 0 12px;opacity:.95;font-size:.92em}
+.em{position:absolute;font-size:2.2em;opacity:.35;animation:fl 6s ease-in-out infinite}
+.btn{all:unset;cursor:pointer;background:var(--tl);color:#fff;padding:3px 18px;border-radius:14px;font-weight:700;transition:.2s;display:inline-block;text-align:center;position:relative;overflow:hidden;margin:3px 2px;font-size:.95em}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0003}.btn:active{transform:scale(.96)}.btn.o{background:var(--ac)}.btn.g{background:var(--pl);color:var(--tx);border:1px solid var(--bd)}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:var(--ac);transition:width .8s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.sc{cursor:pointer;padding:12px 10px;border-radius:18px;background:var(--cd);border:1px solid var(--bd);transition:.25s;position:relative;overflow:hidden;text-align:center;line-height:1.6;box-shadow:var(--sh)}
+.sc:hover{transform:translateY(-5px) rotate(-.8deg)}.sc small{color:var(--mu);display:block;font-size:.8em}
+.ico{width:46px;height:46px;border-radius:50%;background:color-mix(in srgb,var(--c) 18%,transparent);display:flex;align-items:center;justify-content:center;font-size:1.4em;flex:none;margin:0 auto 4px;animation:bn 3s ease-in-out infinite}
+.sh{display:flex;gap:10px;align-items:center;margin-bottom:6px}.sh .ico{margin:0}
+.tag{display:inline-block;font-size:.78em;background:var(--c);color:#fff;border-radius:999px;padding:0 12px;line-height:1.7}
+b[dir]{direction:ltr;unicode-bidi:isolate;display:inline-block;background:var(--pl);border:1px solid var(--bd);padding:0 10px;border-radius:9px;font-family:Cambria,'Times New Roman',serif;line-height:1.6;font-size:.95em}
+.fc{min-height:240px;display:grid;place-items:center;text-align:center;border-radius:20px;padding:18px;cursor:pointer;background:linear-gradient(90deg,#e8891d22,transparent);border:2px solid var(--ac);animation:gl 2.4s infinite}
+.fc .t{font-size:1.35em;font-weight:700;color:var(--hd)}
+.row{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+input[type=search]{width:100%;min-height:46px;border:1px solid var(--bd);border-radius:14px;padding:4px 14px;background:var(--cd);margin:6px 0}
+input[type=range]{width:100%;accent-color:var(--ac)}label{display:block;margin:4px 0}
+.opt{appearance:none;display:block;width:100%;text-align:start;cursor:pointer;background:var(--cd);padding:3px 14px;margin:7px 0;border:2px solid var(--bd);border-radius:14px;transition:.2s;position:relative;overflow:hidden}
+.opt:hover{border-color:var(--tl);transform:translateX(-4px)}.opt.ok{border-color:var(--ok);background:#1f9d5528;animation:pop .5s}.opt.no{border-color:var(--no);background:#d6454528;animation:shk .45s}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0;scrollbar-width:none;align-items:center}
+.sig{margin:22px 0 6px;text-align:center;padding:10px;border-radius:20px;border:2px dashed var(--c)}
+.hw{font-family:Caveat,cursive;font-size:2.3em;color:var(--c);display:block;line-height:1.3}.sig small{color:var(--mu);display:block;font-size:.8em}
+.sb{display:flex;gap:8px;justify-content:center;margin:2px 0}
+.ib{all:unset;cursor:pointer;height:32px;border-radius:999px;background:var(--c);color:#fff;text-align:center;line-height:32px;font-size:.85em;padding:0 14px;transition:.2s}.ib:hover{transform:scale(1.1) rotate(-4deg)}.ib.wa{background:#25a244}
+.rp{position:absolute;border-radius:50%;background:#fff6;transform:scale(0);animation:rp .6s ease-out;pointer-events:none;width:40px;height:40px;margin:-20px 0 0 -20px}@keyframes rp{to{transform:scale(6);opacity:0}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+.toast{position:fixed;top:12px;left:50%;transform:translate(-50%,-90px);background:var(--tl);color:#fff;padding:3px 20px;border-radius:999px;z-index:80;transition:.4s;box-shadow:0 8px 24px #0005;white-space:nowrap}.toast.on{transform:translate(-50%,0)}
+.ov{position:fixed;inset:0;background:#000a;z-index:60;display:none;align-items:flex-end;justify-content:center}.ov.on{display:flex}
+.pn{background:var(--cd);width:100%;max-width:520px;max-height:88vh;overflow:auto;border-radius:24px 24px 0 0;padding:14px 16px;animation:sl .3s}.pn p{margin-top:10px;font-weight:700}
+[data-anim=off] *,[data-anim=off] *::before{animation:none!important;transition:none!important}[data-anim=off] .rv{opacity:1!important;transform:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<i class="bb" style="width:80px;height:80px;top:-20px;inset-inline-start:8%"></i><i class="bb" style="width:50px;height:50px;bottom:6px;inset-inline-end:14%;animation-delay:2s"></i>
+<div class="h1r"><h1>🔬 أكاديمية خواص الموائع</h1><span class="xp" id="xp"></span></div>
+<small>MOAZ OSMAN — الفصل 5 · خواص الموائع الساكنة</small>
+<div class="hr"><button class="hb" id="th" onclick="theme()"></button><button class="hb" onclick="openSet()">⚙️ إعدادات</button><button class="hb" onclick="resetAll()">🔄 إعادة التقدم</button></div>
+<div class="pb"><i id="pg"></i></div><div id="pt"></div>
+</header>
+<div id="tabs"></div>
+<main id="v"></main>
+<div class="sig" style="max-width:740px;margin:20px auto"><span class="hw">Moaz osman</span><small>© جميع الحقوق محفوظة لدى معاذ 2026</small><div class="sb"><a class="ib wa" href="https://wa.me/201031341953" target="_blank" rel="noopener">واتساب</a></div></div>
+<canvas id="fx"></canvas><div class="toast" id="tt"></div>
+<div class="ov" id="ov" onclick="if(event.target==this)closeSet()"><div class="pn" id="pn"></div></div>
+<script>
+const $=s=>document.querySelector(s);
+const L=[
+{n:'الدرس الأول',t:'الضغط والضغط عند نقطة في باطن سائل',i:[
+['الضغط عند نقطة','مقدار القوة المتوسطة المؤثرة عموديًا على وحدة المساحات المحيطة بتلك النقطة. <b dir="ltr">P = F / A</b>'],
+['الضغط عند تأثير قوة مائلة','إذا صنعت القوة زاوية θ مع العمودي على السطح: <b dir="ltr">P = F cosθ / A</b> ، وإذا صنعت زاوية θ مع السطح: <b dir="ltr">P = F sinθ / A</b>'],
+['وحدة قياس الضغط','الباسكال (Pa) ويكافئ <b dir="ltr">N/m² = kg.m⁻¹.s⁻² = J/m³</b>'],
+['العوامل التي يتوقف عليها الضغط على سطح','١) مقدار القوة: يتناسب طرديًا معها عند ثبوت المساحة. ٢) مساحة السطح: يتناسب عكسيًا معها عند ثبوت القوة.'],
+['تفسير تطبيقات الضغط','الضغط يتناسب عكسيًا مع المساحة عند ثبوت القوة: إطارات سيارات النقل الثقيل عريضة وكثيرة لتقليل الضغط على الطريق، وأسنّة الإبر والدبابيس مدببة لزيادة الضغط فتخترق الأجسام بسهولة، وكعب حذاء الفتاة المدبب قد يؤثر بضغط أكبر من قدم الفيل.'],
+['ضغط سائل عند نقطة في باطنه','يقدَّر بوزن عمود السائل الذي قاعدته وحدة المساحات المحيطة بتلك النقطة وارتفاعه البُعد الرأسي بين تلك النقطة وسطح السائل. <b dir="ltr">P = ρgh</b>'],
+['العوامل التي يتوقف عليها ضغط سائل','يتناسب طرديًا مع كثافة السائل ρ ، وعجلة الجاذبية g ، وعمق النقطة h (البُعد العمودي عن سطح السائل) عند ثبوت باقي العوامل.'],
+['قوة دفع الماء','قوة تدفع الجسم المغمور إلى أعلى، وسببها فرق ضغط الماء على السطحين العلوي والسفلي للجسم.'],
+['الضغط الجوي (Pa)','مقدار وزن عمود من الهواء مساحة مقطعه وحدة المساحات وارتفاعه من نقطة معينة حتى نهاية الغلاف الجوي.'],
+['الضغط الكلي عند نقطة في باطن سائل','إذا كان سطح السائل معرضًا للهواء: <b dir="ltr">P = Pa + ρgh</b>'],
+['خصائص الضغط','الضغط كمية قياسية، ويؤثر عند نقطة في باطن سائل في جميع الاتجاهات، والقوة الناشئة عنه على أي سطح تكون عمودية دائمًا على هذا السطح.'],
+['تساوي الضغط في المستوى الأفقي','جميع النقاط في مستوى أفقي واحد في باطن سائل ساكن متجانس لها نفس الضغط، ولهذا يكون سطح الماء في المحيطات والبحار المفتوحة في مستوى واحد.'],
+['القوة الضاغطة على قاع الإناء','<b dir="ltr">F = PA = ρghA = ρgV</b> حيث V حجم السائل و h ارتفاع عموده.'],
+['القوة الضاغطة على جانب رأسي للإناء','<b dir="ltr">F = ½ ρ g h A</b> حيث A مساحة الجانب الرأسي.'],
+['تطبيقات الضغط في باطن سائل','تُبنى السدود أكثر سُمكًا عند القاعدة لتتحمل زيادة ضغط الماء مع العمق. الغواص في الأعماق القليلة يرتدي بدلة غوص عادية (Scuba Suit) مزودة بأسطوانة غاز، وفي الأعماق الكبيرة (500 m فأكثر) بدلة جوية (Atmospheric Diving Suit) يُضخ فيها الهواء ليبقى الضغط الداخلي قريبًا من الضغط الجوي. ويُحفظ الضغط داخل الطائرات والغواصات مساويًا للضغط الجوي.']]},
+{n:'الدرس الثاني',t:'تطبيقات على الضغط عند نقطة في باطن سائل',i:[
+['الأواني المستطرقة','مجموعة أوانٍ مختلفة الشكل ومتصلة معًا عبر قاعدة مشتركة أفقية.'],
+['فكرة عمل الأواني المستطرقة','تساوي الضغط عند جميع النقاط الواقعة في مستوى أفقي واحد في باطن سائل ساكن متجانس، فيتخذ السائل سطحًا أفقيًا واحدًا ويرتفع في الأواني بنفس المقدار بغض النظر عن أشكالها، بشرط أن تكون قاعدة الأواني في مستوى أفقي.'],
+['الأنبوبة ذات الشعبتين','أنبوبة على شكل حرف U ، وفكرة عملها تساوي الضغط عند جميع النقاط الواقعة في مستوى أفقي واحد في باطن سائل ساكن متجانس.'],
+['استخدامات الأنبوبة ذات الشعبتين','تعيين كثافة سائل بمعلومية كثافة سائل آخر لا يمتزج معه، والمقارنة بين كثافتي سائلين لا يمتزجان، وتعيين الكثافة النسبية لسائل لا يمتزج مع الماء.'],
+['تعيين كثافة زيت بالأنبوبة U','عند الاتزان يتساوى الضغط عند نقطتين على السطح الفاصل: <b dir="ltr">ρo·ho = ρw·hw</b> ومنها <b dir="ltr">ρo / ρw = hw / ho</b> (الكثافة النسبية للزيت).'],
+['ارتفاع السائلين في الأنبوبة U','ارتفاع السائل فوق السطح الفاصل يتناسب عكسيًا مع كثافته، فيكون سطح السائل الأقل كثافة أعلى. ولا يؤثر نصف قطر الأنبوبة أو مساحة مقطعها على النسبة <b dir="ltr">ρ₁/ρ₂ = h₂/h₁</b>'],
+['سائلان يمتزجان معًا','يجب الفصل بينهما بسائل ثالث لا يمتزج مع أي منهما، مثل الزئبق للفصل بين الماء والكحول. وعند الاتزان بين أكثر من سائلين: <b dir="ltr">ρ₁h₁ = ρ₂h₂ + ρ₃h₃</b>'],
+['إضافة سائل Y إلى أنبوبة بها سائل X','حجم السائل المزاح لأسفل = حجم المزاح لأعلى: <b dir="ltr">A₁h₁ = A₂h₂</b> . ارتفاع X فوق السطح الفاصل <b dir="ltr">hX = h₁ + h₂</b> ، وارتفاع Y فوقه <b dir="ltr">hY = h₁ + h₃</b> ، وعند السطح الفاصل <b dir="ltr">ρX hX = ρY hY</b>']]},
+{n:'الدرس الثالث',t:'تابع تطبيقات الضغط: البارومتر والمانومتر',i:[
+['البارومتر الزئبقي','جهاز اخترعه العالم تورشيلي لقياس الضغط الجوي.'],
+['تركيب البارومتر الزئبقي','أنبوبة زجاجية منتظمة المقطع طولها حوالي متر مفتوحة من أحد طرفيها، وحوض مناسب الحجم، وكمية من الزئبق.'],
+['خطوات القياس بالبارومتر','توضع كمية من الزئبق في الحوض، تُملأ الأنبوبة تمامًا بالزئبق، ثم تُنكَّس رأسيًا في الحوض مع الحرص على عدم تسرب فقاعات هوائية إلى داخلها.'],
+['فراغ تورشيلي','الحيز فوق سطح الزئبق في الأنبوبة، وهو مفرغ إلا من قليل من بخار الزئبق (يمكن إهمال ضغطه).'],
+['فكرة عمل البارومتر الزئبقي','تساوي الضغط عند النقطتين A (داخل الأنبوبة) و B (على سطح الحوض) في مستوى أفقي واحد: <b dir="ltr">Pa = ρ(Hg) g h</b> ، فارتفاع عمود الزئبق h لا يتغير سواء كانت الأنبوبة رأسية أو مائلة.'],
+['الضغط الجوي القياسي (المعتاد)','مقدار وزن عمود من الهواء عند درجة الصفر السيلزيوس مساحة مقطعه وحدة المساحات وارتفاعه من مستوى سطح البحر حتى نهاية الغلاف الجوي، أو ضغط عمود من الزئبق ارتفاعه 0.76 m. <b dir="ltr">1 atm = 76 cm Hg = 1.013×10⁵ N/m²</b> (ρ = 13595 kg/m³ ، g = 9.8 m/s²)'],
+['العوامل التي يتوقف عليها الضغط الجوي','١) الارتفاع عن سطح البحر: يقل بالارتفاع. ٢) متوسط كثافة الهواء الجوي: يزداد بزيادتها. ٣) درجة الحرارة: يقل بزيادتها. ٤) عجلة الجاذبية الأرضية: يقل بنقصها.'],
+['استخدامات البارومتر الزئبقي','قياس الضغط الجوي، وتعيين ارتفاع جبل أو مبنى: <b dir="ltr">ρ(هواء) h(جبل) = ρ(Hg) (h₁ − h₂)</b>'],
+['وحدات قياس الضغط','سم زئبق (cm Hg) ، ضغط جوي (atm) ، بار (bar) ، باسكال (Pa = N/m²) ، مليمتر زئبق (mm Hg) ويكافئ تور (torr).'],
+['التحويل بين وحدات الضغط','<b dir="ltr">1 atm = 76 cm Hg = 760 mm Hg (torr) = 0.76 m Hg = 1.013×10⁵ Pa = 1.013 bar</b> . الضغط بالوحدة المطلوبة = المقدار المطلوب تحويله × الضغط الجوي بالوحدة المطلوبة ÷ الضغط الجوي بالوحدة المحول منها.'],
+['لماذا يُستخدم الزئبق مادة باروميترية؟','كثافته كبيرة فيكون ارتفاع عموده صغيرًا، ويمكن إهمال ضغط بخاره في درجات الحرارة العادية، وقوى التلاصق بين جزيئاته وجزيئات الزجاج ضعيفة فلا يلتصق بالزجاج، وهو فضي اللون فيسهل رؤيته.'],
+['لماذا لا يصلح الماء مادة باروميترية؟','كثافته صغيرة نسبيًا فيزيد ارتفاع عموده عن 10.3 m (طول غير مناسب عمليًا)، ولا يمكن إهمال الضغط الناشئ عن بخاره فيؤثر على قراءة البارومتر.'],
+['ما لا يؤثر على ارتفاع الزئبق في البارومتر','طول الأنبوبة (بشرط ألا يقل ارتفاعها الرأسي عن قيمة الضغط الجوي بوحدة cm Hg) ، وطول الجزء المغمور ، ومساحة المقطع ، وزاوية الميل (بنفس الشرط) ، وحجم فراغ تورشيلي. فارتفاع الزئبق يتوقف فقط على الضغط الجوي.'],
+['خيط زئبق في أنبوبة شعرية','يحبس حجمًا من الهواء الجاف، وبوحدة cm Hg حيث h طول الخيط: أنبوبة أفقية <b dir="ltr">P = Pa</b> ، رأسية فوهتها لأعلى <b dir="ltr">P = Pa + h</b> ، رأسية فوهتها لأسفل <b dir="ltr">P = Pa − h</b>'],
+['المانومتر','أنبوبة زجاجية ذات شعبتين منتظمة المقطع تحتوي على كمية مناسبة من سائل معلوم الكثافة (ماء أو زئبق). يسمى حسب السائل: مانومتر مائي أو مانومتر زئبقي.'],
+['استخدامات المانومتر','تعيين الفرق بين ضغط غاز محبوس والضغط الجوي، وتعيين ضغط غاز محبوس بمعلومية الضغط الجوي. توصل إحدى شعبتيه بمستودع الغاز وتُترك الأخرى معرضة للهواء الجوي وتسمى الفرع الخالص.'],
+['قراءة المانومتر','سطح السائل في الفرع الخالص في نفس مستوى الآخر: <b dir="ltr">Pgas = Pa</b> ؛ أعلى منه: <b dir="ltr">Pgas = Pa + ρgh</b> ؛ أدنى منه: <b dir="ltr">Pgas = Pa − ρgh</b> . وبالزئبق بوحدة cm Hg: <b dir="ltr">Pgas = Pa ± h</b>'],
+['المانومتر المائي والمانومتر الزئبقي','المائي يفضل لقياس فرق ضغط صغير لأن كثافة الماء صغيرة فيكبر الفرق بين ارتفاعي السطحين فيقاس بدقة. والزئبقي يفضل لقياس فرق ضغط كبير لأن كثافة الزئبق كبيرة فيكون الفرق بين الارتفاعين صغيرًا مناسبًا.'],
+['ضغط الدم','الضغط الانقباضي عند انقباض عضلة القلب ويساوي 120 torr ، والضغط الانبساطي عند انبساطها ويساوي 80 torr للإنسان السليم، وتغير إحداهما يدل على أن الشخص مريض.'],
+['ضغط الهواء في إطار السيارة','عالٍ نسبيًا (مناسب): تقل مساحة التماس مع الطريق ويقل الاحتكاك فتقل سخونة الإطار. منخفض نسبيًا (غير مناسب): تزداد مساحة التماس ويزداد الاحتكاك فتزداد سخونة الإطار.']]},
+{n:'الدرس الرابع',t:'قاعدة باسكال',i:[
+['قاعدة (مبدأ) باسكال','عندما يؤثر ضغط على سائل محبوس في إناء فإن ذلك الضغط ينتقل بتمامه إلى جميع أجزاء السائل كما ينتقل إلى جدران الإناء.'],
+['الضغط عند نقطة في سائل أسفل مكبس','<b dir="ltr">P = Pa + P(مكبس) + ρgh</b> ، وعند وضع ثقل إضافي على المكبس يزداد الضغط بمقدار ΔP: <b dir="ltr">P = Pa + P(مكبس) + ρgh + ΔP</b>'],
+['السوائل والغازات وقاعدة باسكال','تخضع السوائل لقاعدة باسكال لأنها غير قابلة للانضغاط فينتقل الضغط بتمامه. ولا تخضع لها الغازات لأنها قابلة للانضغاط (مسافات بينية كبيرة بين جزيئاتها) فيُستهلك جزء من الشغل المبذول لضغط الجزيئات وينتقل الضغط جزئيًا.'],
+['تطبيقات قاعدة باسكال','المكبس الهيدروليكي ، الفرامل الهيدروليكية للسيارة ، الرافعة الهيدروليكية ، كرسي طبيب الأسنان ، الحفار الهيدروليكي.'],
+['المكبس الهيدروليكي','أنبوبة موصلة بمكبسين أحدهما صغير مساحة مقطعه a والآخر كبير مساحة مقطعه A ، ويمتلئ الحيزان بسائل هيدروليكي مناسب. وظيفته: الحصول على قوة كبيرة تؤثر على المكبس الكبير باستخدام قوة صغيرة تؤثر على المكبس الصغير. وفكرة عمله: قاعدة باسكال.'],
+['شرح عمل المكبس الهيدروليكي','عند اتزان المكبسين في مستوى أفقي واحد: <b dir="ltr">f/a = F/A</b> . وبقانون بقاء الطاقة (مكبس مثالي) الشغل المبذول على الصغير = الشغل الناتج عند الكبير: <b dir="ltr">f·y₁ = F·y₂</b> ومنها <b dir="ltr">F/f = y₁/y₂ = A/a</b> ، أي يتحرك المكبس الكبير مسافة صغيرة لأعلى بتأثير إزاحة كبيرة للصغير لأسفل.'],
+['حالات المكبس الهيدروليكي عند الاستقرار','في نفس المستوى الأفقي: <b dir="ltr">f/a = F/A</b> . في مستويين مختلفين (h ارتفاع عمود السائل بينهما): إذا كان المكبس الكبير أعلى <b dir="ltr">f/a = F/A + ρgh</b> ، وإذا كان الصغير أعلى <b dir="ltr">f/a + ρgh = F/A</b>'],
+['الفائدة الآلية للمكبس الهيدروليكي (η)','<b dir="ltr">η = A/a = R²/r² = y₁/y₂</b> ، وعند الاتزان في مستوى أفقي واحد <b dir="ltr">η = F/f</b> . ليس لها وحدة قياس لأنها نسبة بين كميتين لهما نفس صيغة الأبعاد، وقيمتها دائمًا أكبر من الواحد.'],
+['كفاءة المكبس الهيدروليكي','الكفاءة = الشغل الناتج عند المكبس الكبير ÷ الشغل المبذول على المكبس الصغير = <b dir="ltr">F·y₂ / f·y₁</b> . المكبس لا يضاعف الطاقة أو الشغل، ولا تصل كفاءة أي مكبس عمليًا إلى 100% بسبب الاحتكاك بين المكبسين وجدار الأنبوبة ووجود فقاعات غازية في السائل تستهلك شغلًا لتقليل حجمها.'],
+['الفرامل الهيدروليكية للسيارة','الخلفية: يُستخدم نظام الفرملة بسائل وسيط، فينتقل الضغط من دواسة الفرملة عبر السائل إلى مكابس أسطوانات العجلة ثم حذاء الفرملة فجسم الفرملة، فتنشأ قوة احتكاك توقف السيارة. الأمامية: نظام القرص، تضغط مخدات الفرامل على القرص فينشأ احتكاك يوقف العجلة. والمسافة التي يتحركها حذاء الفرملة صغيرة والقوة كبيرة.'],
+['الرافعة الهيدروليكية','تحتوي على سائل هيدروليكي مثل الزيت، وتُستخدم لرفع السيارات في محطات البنزين.']]}];
+
+const all=L.flatMap((l,a)=>l.i.map((x,b)=>({id:a+'_'+b,term:x[0],def:x[1],l:a})));
+const IC=['💧','🧪','🌡️','🏗️'],COL=['#0e7a85','#e8891d','#3b82f6','#a855f7'];
+let S=Object.assign({done:{},xp:0,best:0,tab:0},JSON.parse(localStorage.getItem('ch5f')||'{}'));S.set=Object.assign({fs:16,ac:'teal',anim:1,snd:1},S.set||{});
+const save=()=>localStorage.setItem('ch5f',JSON.stringify(S));
+const AC={teal:['#0c606b','#1b9aa6','#0e7a85'],blue:['#1e3a8a','#3b82f6','#2563eb'],purple:['#5b21b6','#a855f7','#7c3aed'],green:['#166534','#22c55e','#15803d'],rose:['#9f1239','#fb7185','#e11d48']};
+const ACN={teal:'تركواز',blue:'أزرق',purple:'بنفسجي',green:'أخضر',rose:'وردي'};
+function theme(t){const r=document.documentElement;t=t||(r.dataset.t=='d'?'l':'d');r.dataset.t=t;localStorage.setItem('pt',t);$('#th').textContent=t=='d'?'☀️ نهاري':'🌙 ليلي'}
+function applySet(){const r=document.documentElement,s=S.set,a=AC[s.ac]||AC.teal;r.style.setProperty('--fs',s.fs+'px');r.style.setProperty('--g1',a[0]);r.style.setProperty('--g2',a[1]);r.style.setProperty('--tl',a[2]);r.style.setProperty('--c',a[2]);r.dataset.anim=s.anim?'on':'off'}
+function setv(k,v,el){S.set[k]=v;save();applySet();if(el)el.parentNode.querySelector('b').textContent=v+'px';else openSet()}
+function openSet(){const s=S.set,tg=k=>`<button class="tb${s[k]?' on':''}" onclick="setv('${k}',1)">✅ تشغيل</button><button class="tb${s[k]?'':' on'}" onclick="setv('${k}',0)">⛔ إيقاف</button>`;
+$('#pn').innerHTML=`<h3>⚙️ الإعدادات</h3><label>🔠 حجم الخط: <b style="direction:ltr">${s.fs}px</b><input type=range min=12 max=22 value=${s.fs} oninput="setv('fs',+this.value,this)"></label>
+<p>🎨 لون الموقع</p><div class=tabs>${Object.keys(AC).map(k=>`<button class="tb${s.ac==k?' on':''}" onclick="setv('ac','${k}')"><i class=dot style="background:${AC[k][2]}"></i>${ACN[k]}</button>`).join('')}</div>
+<p>🌗 السمة</p><div class=tabs><button class=tb onclick="theme('l')">☀️ فاتح</button><button class=tb onclick="theme('d')">🌙 داكن</button></div>
+<p>✨ الحركة والتأثيرات</p><div class=tabs>${tg('anim')}</div><p>🔊 الأصوات</p><div class=tabs>${tg('snd')}</div><br><button class="btn o" onclick="closeSet()">تم ✔</button>`;$('#ov').classList.add('on')}
+const closeSet=()=>$('#ov').classList.remove('on');
+function resetAll(){if(confirm('هل تريد مسح كل التقدم والدرجات؟ لا يمكن التراجع.')){const s=S.set;S={set:s};localStorage.setItem('ch5f',JSON.stringify(S));location.reload()}}
+/* مؤثرات */
+const FX={p:[],on:0};
+function SND(f){if(!S.set.snd)return;try{const a=SND.c||(SND.c=new(window.AudioContext||window.webkitAudioContext)());f.forEach((hz,i)=>{const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+i*.09;o.frequency.value=hz;o.type='triangle';g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+.28);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.3)})}catch(e){}}
+function burst(n,x,y,md){if(!S.set.anim)return;const cv=$('#fx'),c=cv.getContext('2d'),K=['#e8891d','#ffd24a','#22c55e','#3b82f6','#ec4899','#a855f7','#14b8a6'];if(cv.width!==innerWidth){cv.width=innerWidth;cv.height=innerHeight}
+for(let i=0;i<n&&FX.p.length<340;i++){const a=md==1?-Math.PI/2+(Math.random()-.5)*2.4:md==2?Math.PI/2+(Math.random()-.5)*1.2:Math.random()*6.28,v=md==2?2+Math.random()*3:6+Math.random()*9;FX.p.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:3+Math.random()*5,c:K[i%7],a:Math.random()*6,va:Math.random()*.4-.2,l:90+Math.random()*60})}
+if(!FX.on){FX.on=1;(function f(){c.clearRect(0,0,cv.width,cv.height);FX.p=FX.p.filter(q=>q.l>0&&q.y<cv.height+20);FX.p.forEach(q=>{q.x+=q.vx;q.y+=q.vy;q.vy+=.3;q.vx*=.99;q.a+=q.va;q.l--;c.save();c.translate(q.x,q.y);c.rotate(q.a);c.globalAlpha=Math.min(1,q.l/30);c.fillStyle=q.c;c.fillRect(-q.r,-q.r/2,q.r*2,q.r);c.restore()});if(FX.p.length)requestAnimationFrame(f);else{FX.on=0;c.clearRect(0,0,cv.width,cv.height)}})()}}
+function celebrate(el,lv){const r=el?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight*.6,width:0},x=r.left+r.width/2,y=r.top;
+if(lv==1){burst(40,x,y,1);SND([660,880])}else if(lv==2){burst(70,x,y,1);burst(40,innerWidth*.12,innerHeight*.85,1);burst(40,innerWidth*.88,innerHeight*.85,1);SND([523,659,784,1047])}
+else{for(let i=0;i<7;i++)setTimeout(()=>burst(45,Math.random()*innerWidth,-10,2),i*220);burst(90,innerWidth/2,innerHeight*.6,1);SND([523,659,784,1047,1319,1568])}
+navigator.vibrate&&navigator.vibrate(lv*25)}
+function toast(t){const e=$('#tt');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2300)}
+function addXp(n){const b=Math.floor(S.xp/100);S.xp+=n;save();hdr();if(Math.floor(S.xp/100)>b){toast('🚀 مستوى جديد '+(Math.floor(S.xp/100)+1)+'!');celebrate(null,3)}}
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.opt,.tb,.sc,.hb,.ib');if(!b)return;const r=b.getBoundingClientRect(),s=document.createElement('i');s.className='rp';s.style.left=e.clientX-r.left+'px';s.style.top=e.clientY-r.top+'px';if(getComputedStyle(b).position=='static')b.style.position='relative';b.appendChild(s);setTimeout(()=>s.remove(),650)});
+const IO='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');IO.unobserve(e.target)}}),{threshold:.06}):null;
+function reveal(){document.querySelectorAll('#v .card,#v .sc,#v .hero').forEach(e=>{e.classList.add('rv');IO?IO.observe(e):e.classList.add('in')})}
+/* الواجهة */
+const app=$('#v'),strip=h=>h.replace(/<[^>]+>/g,''),shuffle=a=>[...a].sort(()=>Math.random()-.5);
+const names=['🏠 الرئيسية',...L.map((l,i)=>IC[i]+' '+l.n),'🃏 بطاقات المراجعة','📝 اختبر نفسك'];
+function hdr(){const n=Object.keys(S.done).length;$('#xp').textContent='⭐ '+S.xp;$('#pg').style.width=(n/all.length*100)+'%';$('#pt').textContent=`تقدمك: ${n} من ${all.length} تعريفًا · المستوى ${Math.floor(S.xp/100)+1}`}
+function tabs(){$('#tabs').innerHTML=names.map((n,i)=>`<button class="tb${i==S.tab?' on':''}" data-i="${i}">${n}</button>`).join('')}
+function go(i){S.tab=i;save();tabs();view();scrollTo(0,0)}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-i]');if(b)go(+b.dataset.i)};
+function view(){app.onclick=null;S.tab==0?home():S.tab<5?lesson(S.tab-1):S.tab==5?cards():quiz(true);reveal()}
+function home(){const n=Object.keys(S.done).length;
+app.innerHTML=`<div class="hero"><i class="em" style="top:8px;inset-inline-end:14px">💧</i><i class="em" style="bottom:8px;inset-inline-end:70px;animation-delay:2s">🌊</i><h2>الفصل الخامس: خواص الموائع الساكنة</h2><p>${all.length} تعريفًا وقانونًا من الكتاب: الضغط، الأواني المستطرقة، البارومتر والمانومتر، وقاعدة باسكال.</p><button class="btn o" data-go="1">${n?'تابع التعلم':'ابدأ الآن'}</button></div>
+<div class="grid">${L.map((l,a)=>{const t=all.filter(x=>x.l==a),d=t.filter(x=>S.done[x.id]).length;return `<div class="sc" data-go="${a+1}" style="--c:${COL[a]}"><div class="ico">${IC[a]}</div><b>${l.n}</b><small>${l.t}</small><div class="bar"><i style="width:${d/t.length*100}%"></i></div><small>${d} / ${t.length}</small></div>`}).join('')}</div>`;
+app.onclick=e=>{const b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)}}
+function card(x){const d=S.done[x.id];return `<section class="card${d?' dn':''}" style="--c:${COL[x.l]}"><div class="sh"><div class="ico">${IC[x.l]}</div><div><span class="tag">${L[x.l].n}</span><h3>${x.term}</h3></div></div><div>${x.def}</div><div style="margin-top:8px"><button class="btn${d?'':' o'}" data-k="${x.id}">${d?'✔ فهمتها':'فهمتها +5 ⭐'}</button></div></section>`}
+function lesson(a){app.innerHTML=`<h2 class="t">${L[a].n}: ${L[a].t}</h2><input type="search" id="q" placeholder="🔎 ابحث في تعريفات هذا الدرس"><div id="list"></div>`;
+const draw=()=>{const q=$('#q').value.trim();$('#list').innerHTML=all.filter(x=>x.l==a&&strip(x.term+x.def).includes(q)).map(card).join('')||'<div class="card">لا توجد نتائج مطابقة.</div>';reveal()};draw();$('#q').oninput=draw;
+app.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;if(S.done[k])delete S.done[k];else{S.done[k]=1;addXp(5);celebrate(b,1)}save();hdr();b.closest('.card').outerHTML=card(all.find(x=>x.id==k))}}
+let deck=[],di=0,flip=0;
+function cards(){if(!deck.length)deck=shuffle(all);const x=deck[di];
+app.innerHTML=`<h2 class="t">🃏 بطاقات المراجعة (${di+1} / ${deck.length})</h2><div class="fc" id="fc">${flip?`<div>${x.def}</div>`:`<div class="t">${x.term}</div>`}</div><p style="text-align:center;color:var(--mu)">اضغط على البطاقة لقلبها</p><div class="row"><button class="btn g" id="pv">السابق</button><button class="btn o" id="kn">${S.done[x.id]?'✔ فهمتها':'فهمتها +5 ⭐'}</button><button class="btn" id="nx">التالي</button></div>`;
+$('#fc').onclick=()=>{flip=!flip;cards()};$('#pv').onclick=()=>{di=(di-1+deck.length)%deck.length;flip=0;cards()};$('#nx').onclick=()=>{di=(di+1)%deck.length;flip=0;cards()};
+$('#kn').onclick=e=>{if(!S.done[x.id]){S.done[x.id]=1;addXp(5);celebrate(e.currentTarget,1)}save();hdr();di=(di+1)%deck.length;flip=0;cards()}}
+let qs=[],qi=0,sc=0,lock=0;
+function quiz(st){if(st){qs=shuffle(all).slice(0,10);qi=0;sc=0}
+if(qi>=qs.length){if(sc>S.best){S.best=sc;save()}celebrate(null,sc>=8?3:sc>=5?2:1);app.innerHTML=`<div class="card"><h2 class="t">🏁 نتيجتك: ${sc} من ${qs.length}</h2><p>أفضل نتيجة: ${S.best} من ${qs.length}</p><div class="bar"><i style="width:${sc/qs.length*100}%"></i></div><div class="row"><button class="btn o" id="re">اختبار جديد</button></div></div>`;$('#re').onclick=()=>quiz(true);reveal();return}
+const x=qs[qi],o=shuffle([x,...shuffle(all.filter(y=>y.id!=x.id)).slice(0,3)]);
+app.innerHTML=`<div class="card"><h2 class="t">📝 سؤال ${qi+1} من ${qs.length}</h2><div class="bar"><i style="width:${qi/qs.length*100}%"></i></div><p>ما المصطلح الذي يعبّر عن:</p><div class="card" style="margin:8px 0;background:var(--pl)">${x.def}</div>${o.map(y=>`<button class="opt" data-o="${y.id}">${y.term}</button>`).join('')}</div>`;lock=0;
+app.onclick=e=>{const b=e.target.closest('[data-o]');if(!b||lock)return;lock=1;const ok=b.dataset.o==x.id;b.classList.add(ok?'ok':'no');if(ok){sc++;addXp(10);celebrate(b,1)}else{app.querySelector(`[data-o="${x.id}"]`).classList.add('ok');SND([220,180])}setTimeout(()=>{qi++;quiz()},1300)}}
+theme(localStorage.getItem('pt')||'l');applySet();hdr();tabs();view();
+</script>
+</body>
+</html>
